@@ -1,0 +1,7 @@
+Goldenrod City	Ilex Forest	Azalea Town	Union Cave	Violet City	National Park	Ruins of Alph
+Goldenrod City	Ilex Forest	Route 34
+Ilex Forest	Azalea Town	DIRECTLY NEXT TO
+Azalea Town	Union Cave	Route 33
+Union Cave	Violet City	Route 32
+Violet City	National Park	Route 36
+National Park	Goldenrod City	Route 35

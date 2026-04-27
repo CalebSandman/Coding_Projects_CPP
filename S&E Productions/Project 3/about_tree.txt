@@ -1,0 +1,37 @@
+Tree Visualization
+==================
+Do you currently own a car?
+--[Yes] Is the car in good working condition?
+----[Yes] Is the monthly payment for the new car, plus the monthly payment of your current car, within your monthly budget?
+------[Yes] Purchase a car
+------[No] Dont purchase a car
+----[Sometimes] Does the car typically require expensive repairs?
+------[Yes] Purchase a car
+------[No] Dont purchase a car
+----[No] Purchase a car
+--[No] Purchase a car
+
+Tree Properties
+==================
+1. Root node: Do you currently own a car?
+2. Internal nodes: 4
+3. External nodes: 6
+4. Tree height: 3
+
+5. Internal Nodes (Preorder):
+Do you currently own a car?
+Is the car in good working condition?
+Is the monthly payment for the new car, plus the monthly payment of your current car, within your monthly budget?
+Does the car typically require expensive repairs?
+
+6. External Nodes (Preorder):
+Purchase a car
+Dont purchase a car
+Purchase a car
+Dont purchase a car
+Purchase a car
+Purchase a car
+
+Tree Analysis
+==================
+Binary tree: NO

@@ -1,0 +1,21 @@
+The output from calling the main function is as follows:
+
+Read it.
+Ship it.
+Buy it.
+Read it.
+Box it.
+Read it.
+
+Reasoning:
+md, a State pointer, points to a Maryland. Because the printMe() function is virtual the Maryland version of the function is called and prints "Read it."
+
+mid, a Region pointer, points to a State. Because the printMe() function is virtual the State version of the function is called and prints "Ship it."
+
+obj, an Object pointer, is currently pointing to a Place and is therefore able to cast to a Place pointer. The result is the Place printMe() function gets called, printing "Buy it."
+
+obj now points to a Maryland. Because it obj is pointing to a Maryland it is able to downcast to a Maryland pointer and print "Read it."
+
+obj now points to a Region. A Region is a Place, so obj can cast to a Place pointer. The virtual printMe() function for a Region prints "Box it."
+
+usa now points to a Maryland. usa is cast from a Place to a Place, essentially nothing happens. Because printMe() is virtual, when called it uses Maryland's version, "Read it."
